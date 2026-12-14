@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Préparation personnelle | Ruben</title>
+  <meta name="description" content="Épreuve E6 : cahier des charges et projet de Ruben.">
+  <script>
+    /* Applique le thème enregistré (ou celui du système) avant l'affichage : pas de flash */
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") t = window.matchMedia && matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/snake.js" defer></script>
+
+<script src="assets/js/oral.js" defer></script>
+</head>
+<body>
+
+<header id="site-header"></header>
+
+<main class="wrap">
+<section class="page-head"><p class="eyebrow">Aide personnelle · Hors présentation au jury</p><h1>Préparation de l’oral E5</h1><p class="lede">La grille de mini-oral du classeur demande de présenter une réalisation en deux minutes : contexte, besoin, contribution personnelle et preuve.</p><div class="actions"><a class="btn btn-primary" href="index.html">Ouvrir le portfolio</a><button type="button" id="timer-start" class="btn btn-ghost">Démarrer 2 min</button><button type="button" id="timer-reset" class="btn btn-ghost">Réinitialiser</button><strong id="oral-timer" role="timer">02:00</strong></div></section><section class="section"><h2 class="section-title">Déroulé conseillé</h2><ol class="steps"><li><div><h3>Contexte — 20 s</h3><p>Où, quand et dans quelle situation ?</p></div></li><li><div><h3>Besoin — 20 s</h3><p>Quel problème fallait-il résoudre ?</p></div></li><li><div><h3>Contribution — 50 s</h3><p>Ce que j’ai personnellement réalisé, avec quels outils et pourquoi.</p></div></li><li><div><h3>Preuve — 30 s</h3><p>Ouvrir un élément concret, montrer le résultat et préciser une compétence réellement démontrable.</p></div></li></ol></section><section class="section"><h2 class="section-title">Questions d’entraînement</h2><article class="real-card"><p class="eyebrow">Scolaire · 2026</p><h3>Calculatrices web et Node.js</h3><h4>Question probable</h4><p>À quoi sert Node.js dans ton projet et comment l’utilisateur accède-t-il à une calculatrice ?</p><details><summary>Éléments à préparer</summary><p>J’ai développé la calculatrice avec HTML, CSS et JavaScript, puis configuré Node.js pour faire fonctionner le site. J’ai organisé les pages et les fonctionnalités pour permettre à l’utilisateur d’accéder aux calculatrices.</p><p class="proof-note">Preuves : Code source du projet, captures d’écran du site et de la calculatrice.</p><p>Prépare une démonstration et explique précisément ce que tu as fait personnellement.</p><a href="e5.html#calculatrices">Ouvrir la fiche</a></details></article><article class="real-card"><p class="eyebrow">Scolaire · 2025–2026</p><h3>Site e-commerce fictif F&amp;C99</h3><h4>Question probable</h4><p>Quelle partie du site as-tu réalisée toi-même ? S’agit-il d’une vitrine ou d’un commerce réellement opérationnel ?</p><details><summary>Éléments à préparer</summary><p>J’ai participé à la conception de l’identité du site et développé les pages de la vitrine. J’ai travaillé sur la structure HTML, la mise en forme CSS et les interactions JavaScript, avec une attention portée à l’aspect visuel et à l’expérience utilisateur.</p><p class="proof-note">Preuves : Code source du site, captures d’écran des pages et présentation du projet.</p><p>Prépare une démonstration et explique précisément ce que tu as fait personnellement.</p><a href="e5.html#fc99">Ouvrir la fiche</a></details></article><article class="real-card"><p class="eyebrow">Scolaire · 2026</p><h3>Installation de systèmes Linux / Windows</h3><h4>Question probable</h4><p>Quel système as-tu installé, sur quel environnement, et comment as-tu vérifié son fonctionnement ?</p><details><summary>Éléments à préparer</summary><p>Installations de Debian, Ubuntu (avec et sans interface graphique), Kali Linux, Windows Server, Windows 10 et Windows 11 mentionnées dans l’inventaire. Les étapes exactes et les configurations réalisées restent à préciser.</p><p class="proof-note">Preuves : Aucune preuve indiquée dans le classeur.</p><p>Prépare une démonstration et explique précisément ce que tu as fait personnellement.</p><a href="e5.html#systemes">Ouvrir la fiche</a></details></article><article class="real-card"><p class="eyebrow">Stage · Ecocea · Juin–juillet 2026</p><h3>Gestion des équipes</h3><h4>Question probable</h4><p>Comment l’interface React communique-t-elle avec le backend Spring Boot ?</p><details><summary>Éléments à préparer</summary><p>J’ai développé la fonctionnalité permettant de créer une équipe, de lui donner un nom, d’ajouter ou retirer des membres et de modifier l’équipe depuis une interface. J’ai travaillé sur la partie backend puis sur l’interface afin de relier les deux.</p><p class="proof-note">Preuves : Code source de la fonctionnalité, captures de l’interface et historique des modifications.</p><p>Prépare une démonstration et explique précisément ce que tu as fait personnellement.</p><a href="e5.html#equipes">Ouvrir la fiche</a></details></article><article class="real-card"><p class="eyebrow">Stage · Ecocea · Juin–juillet 2026</p><h3>Relances de pointage</h3><h4>Question probable</h4><p>Comment calcules-tu un écart de pointage ? Qu’est-ce qui a réellement été testé et qu’est-ce qui restait à finaliser ?</p><details><summary>Éléments à préparer</summary><p>Travail sur une fonctionnalité backend Java destinée à identifier les écarts de pointage et à déclencher une demande de régularisation. Le classeur ne détaille ni les tests ni l’état de l’envoi final.</p><p class="proof-note">Preuves : Aucune preuve indiquée dans le classeur.</p><p>Prépare une démonstration et explique précisément ce que tu as fait personnellement.</p><a href="e5.html#pointage">Ouvrir la fiche</a></details></article></section><section class="section"><h2 class="section-title">À vérifier avant l’oral</h2><div class="real-card"><p>Ne pas annoncer de mise en production ni d’envoi automatique final si ces étapes n’ont pas été réalisées. Ne pas cocher une compétence sans preuve. Ouvrir les fichiers et les démonstrations avant l’oral, et anonymiser les données professionnelles.</p></div></section>
+</main>
+
+<footer id="site-footer" data-tagline="Code with intention."></footer>
+
+</body>
+</html>
