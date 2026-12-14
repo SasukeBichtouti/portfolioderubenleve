@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entreprise | Ruben</title>
+  <meta name="description" content="Présentation de l’entreprise d’accueil de Ruben.">
+  <script>
+    /* Applique le thème enregistré (ou celui du système) avant l'affichage : pas de flash */
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") t = window.matchMedia && matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/snake.js" defer></script>
+</head>
+<body>
+
+<header id="site-header"></header>
+
+<main class="wrap">
+  <section class="page-head">
+    <h1>Mon entreprise</h1>
+    <p class="lede">[Une phrase pour présenter l’entreprise ou l’organisme qui t’accueille en stage ou en alternance, et ton rôle.]</p>
+  </section>
+
+  <div class="rows">
+    <div class="row"><h2>Identité</h2><div><p><strong>Nom :</strong> [Nom de l’entreprise]</p><p><strong>Secteur :</strong> [Secteur d’activité]</p><p><strong>Siège :</strong> [Adresse]</p><p><strong>Effectif :</strong> [Nombre de collaborateurs]</p></div></div>
+    <div class="row"><h2>Service d’accueil</h2><p>[Équipe, nombre de personnes, rôle du service informatique.]</p></div>
+    <div class="row"><h2>Mes missions</h2><div><p>[Mission principale]</p><p>[Autre mission]</p></div></div>
+    <div class="row"><h2>Environnement</h2><ul class="chips"><li>Outil 1</li><li>Outil 2</li><li>Outil 3</li></ul></div>
+  </div>
+  <p style="margin-top:32px"><a class="btn btn-primary" href="e5.html#pro">Voir mes réalisations professionnelles</a></p>
+</main>
+
+<footer id="site-footer" data-tagline="Code with intention."></footer>
+
+</body>
+</html>

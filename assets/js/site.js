@@ -11,9 +11,8 @@
     { href: "index.html", page: "index", label: "Accueil" },
     { href: "e5.html", page: "e5", label: "Épreuve E5" },
     { href: "e6.html", page: "e6", label: "Épreuve E6" },
-    { href: "veille.html", page: "veille", label: "Veille technologique" },
-    { href: "cv.html", page: "cv", label: "CV" },
-    { href: "contact.html", page: "contact", label: "Contact" }
+    { href: "entreprise.html", page: "entreprise", label: "Entreprise" },
+    { href: "veille.html", page: "veille", label: "Veille technologique" }
   ];
 
   var ICON_MARK =
@@ -27,6 +26,10 @@
   var ICON_BURGER =
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">' +
     '<path d="M4 7h16M4 12h16M4 17h16"/></svg>';
+
+  var ICON_THEME =
+    '<svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>' +
+    '<svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
 
   /** Nom de la page courante, sans extension ("index" par défaut). */
   function currentPage() {
@@ -53,12 +56,25 @@
       '<ul class="nav-links" id="nav-links">' + items + "</ul>" +
       '<button type="button" class="nav-game" data-open-snake aria-label="Jouer au Snake">' +
       ICON_GAME + "<span>Snake</span></button>" +
+      '<button type="button" class="nav-theme" aria-label="Passer en thème clair" aria-pressed="false">' + ICON_THEME + '</button>' +
       '<button type="button" class="nav-burger" aria-expanded="false" aria-controls="nav-links" aria-label="Ouvrir le menu">' +
       ICON_BURGER + "</button>" +
       "</nav>";
 
     var nav = host.querySelector(".nav");
     var burger = host.querySelector(".nav-burger");
+    var themeBtn = host.querySelector(".nav-theme");
+
+    function applyTheme(t, save) {
+      document.documentElement.setAttribute("data-theme", t);
+      themeBtn.setAttribute("aria-pressed", String(t === "light"));
+      themeBtn.setAttribute("aria-label", t === "light" ? "Passer en thème sombre" : "Passer en thème clair");
+      if (save) { try { window.localStorage.setItem("theme", t); } catch (e) { /* stockage indisponible */ } }
+    }
+    applyTheme(document.documentElement.getAttribute("data-theme") || "dark", false);
+    themeBtn.addEventListener("click", function () {
+      applyTheme(document.documentElement.getAttribute("data-theme") === "light" ? "dark" : "light", true);
+    });
 
     function setOpen(open) {
       if (open) nav.setAttribute("data-open", "");

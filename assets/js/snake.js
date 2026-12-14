@@ -257,9 +257,9 @@
     // Nourriture
     if (s.food) {
       ctx.save();
-      ctx.shadowColor = "rgba(255,180,84,0.8)";
+      ctx.shadowColor = "rgba(255,209,102,0.8)";
       ctx.shadowBlur = 10;
-      ctx.fillStyle = "#ffb454";
+      ctx.fillStyle = "#ffd166";
       ctx.beginPath();
       ctx.arc(s.food.x * CELL + CELL / 2, s.food.y * CELL + CELL / 2, CELL * 0.34, 0, Math.PI * 2);
       ctx.fill();
@@ -272,7 +272,7 @@
       var seg = s.snake[i];
       var k = n > 1 ? 1 - i / (n - 1) : 1; // 0 = queue, 1 = tête
       var light = 42 + Math.round(k * 22);
-      ctx.fillStyle = i === 0 ? "#9ad0ff" : "hsl(208 85% " + light + "%)";
+      ctx.fillStyle = i === 0 ? "#ffb59e" : "hsl(14 90% " + light + "%)";
       roundRect(seg.x * CELL + 1, seg.y * CELL + 1, CELL - 2, CELL - 2, i === 0 ? 7 : 5);
       ctx.fill();
     }
