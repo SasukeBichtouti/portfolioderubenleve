@@ -109,7 +109,7 @@
     host.className = "site-footer";
     host.innerHTML =
       '<div class="wrap footer-inner" style="max-width:var(--wrap)">' +
-      "<span>© 2026 Ruben — Portfolio</span>" +
+      "<span>© 2026 Ruben Levé — Portfolio</span>" +
       "<span>" + tagline + "</span></div>";
   }
 

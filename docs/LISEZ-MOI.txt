@@ -1,5 +1,4 @@
 Dépose ici tes fichiers, avec EXACTEMENT ces noms :
 - cv.pdf (accueil)
-- tableau-de-synthese.pdf (E5)
-- cahier-des-charges.pdf, fiche-realisation.pdf, documentation-technique.pdf, schema.png (E6)
-Les éléments "à compléter" et les textes entre [crochets] sont dans e5.html, e6.html et entreprise.html.
+- cahier-des-charges.pdf, fiche-realisation.pdf, documentation-technique.pdf, schema.png (page E6)
+Les textes entre [crochets] sont à compléter dans e6.html et entreprise.html.
