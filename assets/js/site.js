@@ -98,7 +98,7 @@
       if (!nav.contains(e.target)) setOpen(false);
     });
     window.addEventListener("resize", function () {
-      if (window.innerWidth > 1000) setOpen(false);
+      if (window.innerWidth > 900) setOpen(false);
     });
   }
 

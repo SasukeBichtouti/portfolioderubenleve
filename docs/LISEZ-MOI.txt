@@ -1,13 +1,5 @@
-PORTFOLIO E5 — MODE D'EMPLOI
-
-1. Décompresser le ZIP intégralement, puis ouvrir index.html dans Chrome ou Edge.
-2. Ouvrir Épreuve E5 puis Tableau de synthèse. Le classeur original est inclus dans docs/tableau-de-synthese.xlsx.
-3. Cliquer sur les réalisations pour accéder aux fiches. Le filtre C1 à C6 est facultatif.
-4. Le bouton Imprimer le tableau / PDF permet d'enregistrer un PDF depuis le navigateur (format paysage).
-5. Pour s'entraîner, ouvrir preparation-oral.html séparément : cette page n'est pas dans la navigation du jury.
-
-IMPORTANT : Matrice_E5 était vide. Les « ? » reproduisent les compétences possibles listées dans Inventaire_etudiant, pas des compétences validées. Aucun fichier de preuve, CV ni livrable E6 n'était joint. Les textes indiquent les preuves déclarées, sans liens fictifs.
-Pour ajouter des preuves, copier les fichiers dans docs/preuves/ et compléter assets/js/preuves.js selon son exemple. Anonymiser les informations professionnelles.
-Pour mettre à jour les compétences, compléter d'abord la matrice Excel puis adapter les lignes et fiches dans e5.html (data-skills compris).
-
-Le site fonctionne hors ligne ; les polices Google sont facultatives (polices système en remplacement).
+Dépose ici tes fichiers, avec EXACTEMENT ces noms :
+- cv.pdf (accueil)
+- tableau-de-synthese.pdf (E5)
+- cahier-des-charges.pdf, fiche-realisation.pdf, documentation-technique.pdf, schema.png (E6)
+Les éléments "à compléter" et les textes entre [crochets] sont dans e5.html, e6.html et entreprise.html.
